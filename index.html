@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SB Batuan Web Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="FontColors.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+</head>
+<!--<style>
+  .slideshow-container {
+    position: relative;
+    max-width: 800px;
+    height: 400px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+
+  .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+  }
+
+  .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .slide.active {
+    opacity: 1;
+  }
+
+</style> -->
+
+
+<body>
+
+    <header class="header">
+        <img src="logo.png">
+    </header>
+
+   <topborder>
+        <div class="borderline"> </div>
+   </topborder>
+    
+   <nav class="navbar" id="navbar">
+    <ul>
+      <li><a href="#"  onclick="showContent('home')">HOME</a></li>
+      <li class="dropdown">
+        <a href="#" onclick="toggleDropdown(event)">GOVERNANCE ▾</a>
+        <ul class="dropdown-menu">
+          <!--<li><a href="#">MISSION</a></li>
+          <li><a href="#">VISSION</a></li>
+          <li><a href="#">ORGANIZATIONAL STRUCTURE</a></li> -->
+        <div>
+          <div><a href="#" onclick="showContent('mission')">MISSION</a></div>
+          <div><a href="#" onclick="showContent('vission')">VISSION</a></div>
+          <div><a href="#" onclick="showContent('org')">ORGANIZATIONAL STRUCTURE</a></div>
+        </div>
+        </ul>
+      </li>
+      <li><a href="#" onclick="showContent('Ordinances')">ORDINANCES</a></li>
+      <li><a href="#" onclick="showContent('News')">NEWS</a></li>
+      <li><a href="#" onclick="showContent('Aboutus')">ABOUT US!</a></li>
+    </ul>
+  </nav>
+
+<midborder>
+    <div class="borderline"> </div>
+</midborder>
+<!--<div id="home" class="content active" style="height:700px; background:url('dailycolors.jpg') center/cover no-repeat;"> </div> -->
+<!--start slideshow  --> 
+<div id="home" class="content active">
+  <div class="slideshow-container">
+
+    <div class="slide active">
+      <img src="dailycolors.jpg" alt="Slide 1">
+    </div>
+
+    <div class="slide">
+      <img src="guimbawan.jpg" alt="Slide 2">
+    </div>
+
+    <div class="slide">
+      <img src="basak.jpg" alt="Slide 3">
+    </div>
+
+  </div>
+
+  <script>
+      let slides = document.querySelectorAll("#home .slide");
+      let currentSlide = 0;
+      let slideInterval;
+
+      function startSlideshow() {
+        if (slideInterval) return;
+
+        slideInterval = setInterval(() => {
+          slides[currentSlide].classList.remove("active");
+          currentSlide = (currentSlide + 1) % slides.length;
+          slides[currentSlide].classList.add("active");
+        }, 4000);
+      }
+
+      function stopSlideshow() {
+        clearInterval(slideInterval);
+        slideInterval = null;
+      }
+
+      startSlideshow(); // auto-start on HOME load
+  </script>
+
+</div>  
+<!--<div id="home" class="content active" style="height:700px; background:url('dailycolors.jpg') center/cover no-repeat;"> </div> 
+      <div id="home" class="content active">
+        <div class="slide active">
+          <img src="dailycolors.jpg" alt="Slide 1">
+        </div>
+
+        <div class="slide">
+          <img src="guimbawan.jpg" alt="Slide 2">
+        </div>
+
+        <div class="slide">
+          <img src="basak.jpg" alt="Slide 3">
+        </div>
+    </div>
+
+    <script>
+        let slides = document.querySelectorAll(".slide");
+        let currentSlide = 0;
+
+        function showNextSlide() {
+          slides[currentSlide].classList.remove("active");
+          currentSlide = (currentSlide + 1) % slides.length;
+          slides[currentSlide].classList.add("active");
+        }
+
+        setInterval(showNextSlide, 4000); // change every 4 seconds
+    </script> <!--end slideshow--> 
+  
+
+ <main class="content-area">
+ <CENTER>
+  
+  <div id="mission" class="content active" style="height:800px; background:url('gavel.jpg') center/cover no-repeat;"> 
+
+  <br>
+     <br>
+    <h1>MISSION</h1>
+         <br>
+     <br>
+     <br>
+
+    <H2> 
+    <p>Unified leadership and strong political will</p>
+    <p>to render prompt, quality and customer-oriented service</p> 
+    <p>to the general publiv with systematic procedures and good </p>
+    <p>internal control system through updated technology proper information</p>
+    <p>dissemination in friendly and constructive environment by working</p>
+    <p>as team towards a common goal for the constituents utmost satisfaction</p>
+   </H2>
+  </div>
+
+  <div id="vission" class="content active" style="height:800px; background:url('sessionhall.avif') center/cover no-repeat;">
+     <br>
+     <br>
+     <br>
+     <br>
+     <br>
+    <h1>VISSION</h1>
+     <br>
+     <br>
+     <br>
+    <H2> 
+    <p>BATUAN is a dominant player in Agro-eco tourism industry and </p>
+    <p>major producer of high valued agricultural products in the</p> 
+    <p>province of Bohol with God-centered, family oriented, </p>
+    <p>civic and development minded, peace loving,</p>
+    <p>law abiding and empowered constituents responsibility </p>
+    <p>managing the environment and their affairs and guided by</p>
+    <p>just efficient, competent and committed leaders</p>
+    <p>adhering to the principles of good governance.</p>
+   </H2>
+  </div>
+
+  <div id="org" class="content">
+   <h2>ORGANIZATIONAL CHART</h2>
+    <IMG src="orgchart.avif" width="50%" height="50%">
+  </div>
+
+  <div id="Ordinances" class="darkcontent">
+     <h2>Municipal Ordinances</h2>
+    <p>List of enacted ordinances and resolutions.</p> 
+  </div>
+
+    <div id="News" class="darkcontent">
+        <h2>TRANSPARENCY</h2>
+    </div>
+ </CENTER>
+    <div id="Aboutus" class="content active">
+
+      <div class="container">
+
+          <!-- LEFT: DETAILS -->
+          <div class="details">
+            <h2>Municipality of Batuan</h2>
+            <p>
+              Batuan is a 4th class municipality in the Province of Bohol,
+              known for its agricultural lands and proximity to the
+              Chocolate Hills.
+            </p>
+
+            <ul>
+              <li><strong>Province:</strong> Bohol</li>
+              <li><strong>Region:</strong> Central Visayas</li>
+              <li><strong>Classification:</strong> 4th Class Municipality</li>
+            </ul>
+          </div>
+
+          <!-- RIGHT: MAP -->
+          <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3931.819248063009!2d124.14477817398674!3d9.78135687676091!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aa3e25da091561%3A0x1e711df89adbb8a8!2sBatuan%20Municipal%20Hall!5e0!3m2!1sen!2sph!4v1770167484851!5m2!1sen!2sph"
+                width="50%"
+                height="350"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+
+        </div> 
+
+ 
+<!--
+
+        <h2>CONTACT US!</h2>
+      <table style="width:100%;">
+        <tr>
+            <th style="width:30%;"></th>
+            <th style="width:70%;"></th>
+                    <div class="map-container">
+                        <iframe
+                          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3931.819248063009!2d124.14477817398674!3d9.78135687676091!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aa3e25da091561%3A0x1e711df89adbb8a8!2sBatuan%20Municipal%20Hall!5e0!3m2!1sen!2sph!4v1770167484851!5m2!1sen!2sph"
+                          width="50%"
+                          height="350"
+                          style="border:0;"
+                          allowfullscreen=""
+                          loading="lazy"
+                          referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+        </tr>
+
+<!--
+        <td>
+          Call us at 038-417-5332
+        </td>
+        <td width="300">
+          <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3931.819248063009!2d124.14477817398674!3d9.78135687676091!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aa3e25da091561%3A0x1e711df89adbb8a8!2sBatuan%20Municipal%20Hall!5e0!3m2!1sen!2sph!4v1770167484851!5m2!1sen!2sph"
+            width="50%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        </td>
+      </table> -->
+        
+
+    </div>
+ 
+</main>
+
+
+    <bottomborder>
+        <div class="borderline"> </div>
+    </bottomborder>
+
+    <footer class="footer">
+        <p>© 2026 TOYBITZZZ</p>
+    </footer>
+</body>
+</html>

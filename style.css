@@ -1,0 +1,430 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    background-color: #365b2d;
+    /*background-color: #2c3e50;*/
+    color: white; 
+    padding: 10px;
+    text-align: center;
+}
+
+.borderline {
+    background-color: #EFBF04;
+    /*background-color: hwb(59 0% 0%);*/
+    height: 5px;
+}
+/* MAIN CONTENT
+.content {
+    display: flex;
+    justify-content:  left;
+    min-height: 80px;
+    padding: 20px;
+    background-color: #f5f2c7; 
+    /*background-color: #ff0000;
+    
+} */
+
+
+
+/* CONTENT */
+.content-area {
+  padding: 0px;
+  background: #ffffff;
+  min-height: 70vh;
+}
+
+.content {
+  display: none;
+  animation: fadeIn 0.3s ease;
+  color:#ffffff
+}
+
+.content.active {
+  display: block;
+}
+
+
+
+/* CONTENT CARDS */
+.card {
+    background-color: #ecf0f1;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+    border-radius: 8px;
+    transition:  0.3s;
+}
+.menu {
+    /*background-color: #f5f2c7;;
+    /*padding: 20px;
+    align-items: left;
+    /*border-radius: 8px;
+    transition:  0.3s; */
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 32px;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 24px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {}
+
+/* Tablet */
+@media (max-width: 768px) {}
+
+/* Laptop */
+@media (max-width: 1024px) {}
+
+
+/* Small (compact, icon buttons, tags) */
+button-sm { padding: 6px 12px;  font-size: 0.875rem; }
+
+/* Medium (default for most apps) */
+button-md { padding: 10px 20px; font-size: 1rem;    }
+
+/* Large (primary actions, mobile-friendly) */
+button-lg { padding: 14px 28px; font-size: 1.125rem; transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+
+/* Fixed-height style (very common in design systems) */
+button-fixed { 
+  height: 44px;               /* or 48px, 40px, 56px */
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+button {
+  height: 48px;                /* very common value in 2025 */
+  padding: 0 20px;             /* only horizontal padding */
+  font-size: 1rem;
+  line-height: 48px;           /* ← important for vertical centering */
+  border: none;
+  border-radius: 8px;
+  background: #2c3e50;
+  color: white;
+}
+
+/* OR — even better vertical centering (more reliable) */
+button.fixed-height {
+  height: 48px;
+  padding: 0 20px;
+  display: inline-flex;        /* or flex */
+  align-items: center;         /* perfect vertical centering */
+  justify-content: center;
+  gap: 8px;                    /* if button has icon + text */
+}
+
+
+/* FOOTER */
+
+.footer {
+  background-color: #365b2d;  
+  /*background-color: #2c3e50;*/
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.maindisplay {
+    background-color: #607183;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* HEADER */
+.lgu-header {
+  background-color: #0b3c5d;
+  color: #ffffff;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+/* MENU */
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar ul li {
+  position: relative;
+}
+
+.navbar ul li a {
+  color: #1d5c85;
+  text-decoration: none;
+  padding: 12px 16px;
+  display: block;
+  font-size: 14px;
+}
+
+.navbar ul li a:hover {
+  background-color: hwb(59 0% 0%);
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  min-width: 220px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+.dropdown-menu li a {
+  color: #0b3c5d;
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #f2f6f9;
+}
+
+/* SHOW DROPDOWN DESKTOP */
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* MOBILE MENU BUTTON */
+.menu-toggle {
+  display: none;
+  font-size: 22px;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar {
+    display: none;
+    width: 100%;
+    background-color: #0b3c5d;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+  }
+
+  .navbar ul li a {
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .navbar.active {
+    display: block;
+  }
+
+  /* MOBILE DROPDOWN */
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    display: none;
+  }
+
+  .dropdown.active .dropdown-menu {
+    display: block;
+  }
+}
+
+.image-box {
+  width: 100%;
+  max-width: 500px;
+  min-height: 300px;
+  border: 1px solid #ccc;
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f7fa;
+}
+
+.map-container {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+  .container {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .details {
+    flex: 1;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 8px;
+  }
+
+  .map {
+    flex: 1;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  /* Mobile responsive */
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+    }
+
+    .map {
+      height: 300px;
+    }
+  }
+
+.slideshow-container {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  height: 700px;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+/* ABOUT US SECTION CENTERING */
+#Aboutus {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* MAIN CARD */
+#Aboutus .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 1100px;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* LEFT DETAILS */
+#Aboutus .details {
+  color: #000000; /* visible on dark bg */
+  line-height: 1.7;
+}
+
+#Aboutus .details h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #ffd966; /* LGU gold accent */
+}
+
+#Aboutus .details p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+#Aboutus .details ul {
+  list-style: none;
+  padding: 0;
+}
+
+#Aboutus .details li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+#Aboutus .details strong {
+  color: #9ad0ff;
+}
+
+/* RIGHT MAP */
+#Aboutus .map-container iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  border-radius: 12px;
+}
+
+/* MOBILE FRIENDLY */
+@media (max-width: 900px) {
+  #Aboutus .container {
+    grid-template-columns: 1fr;
+  }
+
+  #Aboutus .map-container iframe {
+    min-height: 280px;
+  }
+}

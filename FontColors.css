@@ -1,0 +1,5 @@
+ .darkcontent {
+  display: none;
+  animation: fadeIn 0.3s ease;
+  color:#444444
+}
